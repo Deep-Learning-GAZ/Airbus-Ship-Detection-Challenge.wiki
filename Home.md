@@ -13,3 +13,5 @@ The data is not uploaded to the version control system, it should be downloaded 
     * ...
   * train_ship_segmentations.csv
   * test_ship_segmentations.csv
+## Usefull resorces
+Python types: [Medium article](https://medium.com/@ageitgey/learn-how-to-use-static-type-checking-in-python-3-6-in-10-minutes-12c86d72677b)
