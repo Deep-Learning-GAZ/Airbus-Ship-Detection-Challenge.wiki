@@ -1,8 +1,11 @@
 # Welcome to the Airbus Ship Detection Challenge wiki!
-## About CI
-Tasks are collected in under the Issues tab. From the filter select _Everything assigned to you_ to see only your tasks.
-Please include the issue's number in your commit message. For example: _#1 Class interface created_.
+## About the project
+Our project aims to create a neural network to detect ships on a satellite image. This task is important to track traffic and increase security against pirates.
+
+There are many solutions for object detection on image, but they were not yet implemented on satellite images to detect ships. Previous solutions use classic computer vision techniques.
 ## Data structure
+The Data can be downloaded from this [Kaggle competition](https://www.kaggle.com/c/airbus-ship-detection/data). Than the data should be unzip and ordered as described bellow.
+
 The data is not uploaded to the version control system, it should be downloaded separately. From the root of the project the structure look as following:
 * data
   * train
@@ -13,5 +16,3 @@ The data is not uploaded to the version control system, it should be downloaded 
     * ...
   * train_ship_segmentations.csv
   * test_ship_segmentations.csv
-## Usefull resorces
-Python types: [Medium article](https://medium.com/@ageitgey/learn-how-to-use-static-type-checking-in-python-3-6-in-10-minutes-12c86d72677b)
