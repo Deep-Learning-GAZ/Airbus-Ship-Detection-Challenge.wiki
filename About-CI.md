@@ -1,0 +1,1 @@
+Tasks are collected in under the Issues tab. From the filter select Everything assigned to you to see only your tasks. Please include the issue's number in your commit message. For example: #1 Class interface created.
